@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>육곱하기 신풍점 · 서울 신길동 한우 소곱창 맛집</title>
+  <meta name="description" content="육곱하기 신풍점 - 서울 영등포구 신길동 한우 소곱창 전문점. 20년 노하우 불쇼, 직접 담근 파김치, 신선한 간·천엽. 신풍역 1번 출구 도보 1분, 매일 16:00~03:00 (일요일 휴무). 네이버 예약 시 1만원 할인쿠폰." />
+  <meta name="keywords" content="육곱하기, 육곱하기 신풍점, 신풍역 맛집, 신길동 맛집, 영등포 소곱창, 한우곱창, 곱창 맛집, 대창, 막창, 육회, 곱창전골" />
+  <meta name="author" content="육곱하기 신풍점" />
+  <meta name="theme-color" content="#13100e" />
+  <link rel="canonical" href="https://6xhaki.github.io/" />
+
+  <meta property="og:type" content="restaurant" />
+  <meta property="og:site_name" content="육곱하기 신풍점" />
+  <meta property="og:title" content="육곱하기 신풍점 · 신풍역 한우 소곱창" />
+  <meta property="og:description" content="20년 노하우 불쇼 한우곱창, 직접 담근 파김치. 서울 영등포구 신풍로 56-1, 신풍역 1번 출구 도보 1분. 매일 16:00~03:00 (일요일 휴무)" />
+  <meta property="og:url" content="https://6xhaki.github.io/" />
+  <meta property="og:image" content="https://6xhaki.github.io/images/bulshow.jpg" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="육곱하기 신풍점 · 신풍역 한우 소곱창" />
+  <meta name="twitter:description" content="20년 노하우 불쇼 한우곱창, 직접 담근 파김치. 신풍역 1번 출구 도보 1분." />
+  <meta name="twitter:image" content="https://6xhaki.github.io/images/bulshow.jpg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Do+Hyeon&display=swap" rel="stylesheet" />
+  <link rel="icon" href="images/bulshow.jpg" />
+  <style>
+    :root {
+      --bg: #13100e;
+      --surface: #1d1815;
+      --surface-2: #261f1b;
+      --border: rgba(245, 194, 120, 0.16);
+      --text: #faf5ee;
+      --muted: #c2b5a6;
+      --accent: #f59e0b;
+      --accent-hot: #ea580c;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --radius: 18px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding-bottom: calc(28px + env(safe-area-inset-bottom));
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      min-height: 410px;
+      display: flex;
+      align-items: flex-end;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 45%;
+      filter: brightness(0.68) contrast(1.06);
+      transform: scale(1.02);
+    }
+
+    .hero-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        180deg,
+        rgba(19, 16, 14, 0.25) 0%,
+        rgba(19, 16, 14, 0.55) 50%,
+        rgba(19, 16, 14, 0.96) 100%
+      );
+    }
+
+    .hero-inner {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 40px 18px 26px;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      padding: 5px 11px;
+      border-radius: 999px;
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid rgba(245, 158, 11, 0.42);
+      color: #fcd34d;
+      backdrop-filter: blur(6px);
+    }
+
+    .hero h1 {
+      font-family: 'Do Hyeon', 'Pretendard', sans-serif;
+      font-size: clamp(32px, 7vw, 50px);
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      line-height: 1.12;
+      margin-bottom: 8px;
+    }
+
+    .hero-sub {
+      font-size: 15px;
+      color: #e7ddd0;
+      margin-bottom: 18px;
+      max-width: 560px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+
+    .hero-meta span {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .cta-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 600px) {
+      .cta-grid {
+        grid-template-columns: 1.3fr 1fr 1fr;
+      }
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 13px 16px;
+      border-radius: 14px;
+      font-size: 14.5px;
+      font-weight: 700;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+      cursor: pointer;
+      border: 1px solid transparent;
+      text-align: center;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--accent), var(--accent-hot));
+      color: #160e07;
+      box-shadow: 0 8px 22px rgba(234, 88, 12, 0.32);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.16);
+      color: var(--text);
+      backdrop-filter: blur(8px);
+    }
+
+    /* Sections */
+    section {
+      padding: 30px 0 8px;
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .sec-title {
+      font-family: 'Do Hyeon', 'Pretendard', sans-serif;
+      font-size: 23px;
+      font-weight: 400;
+      color: var(--text);
+    }
+
+    .sec-note {
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    /* Coupon banner */
+    .coupon-banner {
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.18), rgba(234, 88, 12, 0.14));
+      border: 1px solid rgba(245, 158, 11, 0.38);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .coupon-banner strong {
+      display: block;
+      font-size: 15.5px;
+      color: #fde68a;
+      margin-bottom: 2px;
+    }
+
+    .coupon-banner p {
+      font-size: 13px;
+      color: #e7ddd0;
+    }
+
+    /* Highlights */
+    .pillars {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 720px) {
+      .pillars {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .pillar {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .pillar-icon {
+      font-size: 24px;
+      margin-bottom: 8px;
+    }
+
+    .pillar h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: #fde68a;
+    }
+
+    .pillar p {
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    /* Menu tabs */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 14px;
+      scrollbar-width: none;
+    }
+
+    .tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .tab-btn {
+      flex: 0 0 auto;
+      padding: 9px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--accent);
+      color: #160e07;
+      border-color: var(--accent);
+    }
+
+    .menu-panel {
+      display: none;
+    }
+
+    .menu-panel.active {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 720px) {
+      .menu-panel.active {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .menu-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .menu-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #fcd34d;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .menu-card h3 span {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+
+    .menu-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .menu-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed rgba(255, 255, 255, 0.08);
+      font-size: 14px;
+    }
+
+    .menu-item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .menu-name {
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .menu-sub {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .menu-price {
+      font-weight: 700;
+      color: #fde68a;
+      white-space: nowrap;
+    }
+
+    .menu-footnote {
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+    }
+
+    @media (min-width: 720px) {
+      .gallery {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 14px;
+      }
+    }
+
+    .photo-card {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      aspect-ratio: 4 / 5;
+      cursor: pointer;
+    }
+
+    .photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .photo-card:hover img {
+      transform: scale(1.04);
+    }
+
+    .photo-cap {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 24px 12px 10px;
+      background: linear-gradient(180deg, transparent, rgba(12, 10, 8, 0.9));
+      font-size: 13px;
+      font-weight: 600;
+      color: #faf5ee;
+    }
+
+    /* Info & Channels */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 720px) {
+      .info-grid {
+        grid-template-columns: 1.2fr 1fr;
+      }
+    }
+
+    .info-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+    }
+
+    .info-row {
+      display: flex;
+      gap: 12px;
+      padding: 9px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+      font-size: 14px;
+    }
+
+    .info-row:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .info-label {
+      width: 78px;
+      flex: 0 0 78px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .sns-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .sns-link {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 12px;
+      border-radius: 12px;
+      background: var(--surface-2);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    /* Footer / Edit prompt */
+    .owner-bar {
+      margin-top: 28px;
+      padding: 16px;
+      border-radius: var(--radius);
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px dashed rgba(245, 194, 120, 0.25);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .owner-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      color: #fde68a;
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    /* Lightbox */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 99;
+      background: rgba(0, 0, 0, 0.88);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox img {
+      max-width: 100%;
+      max-height: 84vh;
+      border-radius: 14px;
+      object-fit: contain;
+    }
+
+    .lightbox-close {
+      position: fixed;
+      top: 18px;
+      right: 18px;
+      background: rgba(255, 255, 255, 0.16);
+      color: #fff;
+      border: none;
+      border-radius: 999px;
+      width: 40px;
+      height: 40px;
+      font-size: 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <img class="hero-bg" src="images/bulshow.jpg" alt="육곱하기 신풍점 한우곱창 불쇼" />
+    <div class="hero-scrim"></div>
+    <div class="hero-inner">
+      <div class="badge-row">
+        <span class="badge">🔥 20년 노하우 불쇼 한우곱창</span>
+        <span class="badge">🚇 신풍역 1번 출구 도보 1분</span>
+      </div>
+      <h1>육곱하기 신풍점</h1>
+      <p class="hero-sub">잡내 없이 고소한 한우 소곱창과 직접 담근 파김치, 화려한 불쇼까지 함께 즐기는 신길동 소곱창 전문점입니다.</p>
+      <div class="hero-meta">
+        <span>🕓 16:00 ~ 03:00 (일요일 휴무)</span>
+        <span>📍 서울 영등포구 신풍로 56-1 좌측 101호</span>
+      </div>
+      <div class="cta-grid">
+        <a class="btn btn-primary" href="https://m.place.naver.com/restaurant/38737253" target="_blank" rel="noopener">
+          📅 네이버 예약 · 1만원 쿠폰
+        </a>
+        <a class="btn btn-ghost" href="https://m.place.naver.com/restaurant/38737253" target="_blank" rel="noopener">
+          📍 네이버 지도 보기
+        </a>
+        <a class="btn btn-ghost" href="https://www.instagram.com/6xhaki/" target="_blank" rel="noopener">
+          📸 인스타 @6xhaki
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <div class="coupon-banner">
+        <div>
+          <strong>🎟️ 네이버 예약 시 10,000원 할인쿠폰 (1테이블 1매)</strong>
+          <p>방문 전 네이버 플레이스 예약으로 알뜰하게 이용해 보세요. 배민·쿠팡이츠 배달도 운영 중입니다.</p>
+        </div>
+        <a class="btn btn-primary" href="https://m.place.naver.com/restaurant/38737253" target="_blank" rel="noopener">
+          예약하러 가기
+        </a>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <h2 class="sec-title">왜 육곱하기 신풍점일까요?</h2>
+      </div>
+      <div class="pillars">
+        <div class="pillar">
+          <div class="pillar-icon">🔥</div>
+          <h3>20년 노하우 불쇼</h3>
+          <p>강한 불쇼로 잡내는 날리고, 한우 곱창 특유의 고소한 곱과 불향을 그대로 살렸습니다.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">🥬</div>
+          <h3>직접 담근 파김치 · 부추무침</h3>
+          <p>매장에서 직접 담근 알싸한 파김치와 신선한 부추무침이 곱창의 풍미를 더해줍니다.</p>
+        </div>
+        <div class="pillar">
+          <div class="pillar-icon">🥩</div>
+          <h3>신선한 간 · 천엽 · 등골</h3>
+          <p>매일 정성껏 손질한 한우 곱창·대창·막창과 신선한 간·천엽·등골까지 푸짐하게 즐기실 수 있습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu">
+      <div class="sec-head">
+        <h2 class="sec-title">매장 메뉴판</h2>
+        <span class="sec-note">홀 매장 기준 · 배달 가격 별도</span>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" data-tab="grill" type="button">구이 · 모듬</button>
+        <button class="tab-btn" data-tab="yukhoe" type="button">육회 · 세트</button>
+        <button class="tab-btn" data-tab="meal" type="button">전골 · 식사</button>
+        <button class="tab-btn" data-tab="drink" type="button">주류 · 리뷰이벤트</button>
+      </div>
+
+      <div class="menu-panel active" id="tab-grill">
+        <div class="menu-card">
+          <h3>한우곱창모듬 <span>1인분 추가 불가</span></h3>
+          <ul class="menu-list">
+            <li class="menu-item"><span class="menu-name">한판 <span class="menu-sub">450g · 2인 추천</span></span><span class="menu-price">45,000원</span></li>
+            <li class="menu-item"><span class="menu-name">큰판 <span class="menu-sub">600g · 3인 추천</span></span><span class="menu-price">56,000원</span></li>
+            <li class="menu-item"><span class="menu-name">왕판 <span class="menu-sub">800g · 4인 추천</span></span><span class="menu-price">68,000원</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-card">
+          <h3>한우곱창구이 <span>단품 · 특수부위</span></h3>
+          <ul class="menu-list">
+            <li class="menu-item"><span class="menu-name">한우곱창 1인 (250g)</span><span class="menu-price">25,000원</span></li>
+            <li class="menu-item"><span class="menu-name">한우곱창 2인 (500g)</span><span class="menu-price">48,000원</span></li>
+            <li class="menu-item"><span class="menu-name">한우곱창 3인 (750g)</span><span class="menu-price">71,000원</span></li>
+            <li class="menu-item"><span class="menu-name">한우곱창 4인 (1kg)</span><span class="menu-price">90,000원</span></li>
+            <li class="menu-item"><span class="menu-name">간천엽 / 등골</span><span class="menu-price">8,000원 / 15,000원</span></li>
+          </ul>
+        </div>
+
+        <div class="menu-card">
+          <h3>단품 구이류 (소)</h3>
+          <ul class="menu-list">
+            <li class="menu-item"><span class="menu-name">소곱창 (250g)</span><span class="menu-price">9,900원</span></li>
+            <li class="menu-item"><span class="menu-name">소대창 (250g)</span><span class="menu-price">18,000원</span></li>
+            <li class="menu-item"><span class="menu-name">소막창 (250g)</span><span class="menu-price">18,000원</span></li>
+            <li class="menu-item"><span class="menu-name">소특양 (250g)</span><span class="menu-price">19,000원</span></li>
+            <li class="menu-item"><span class="menu-name">염통 (100g)</span><span class="menu-price">10,000원</span></li>
+            <li class="menu-item"><span class="menu-name">한우우설 (200g)</span><span class="menu-price">38,000원</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-yukhoe">
+        <div class="menu-card">
+          <h3>신선 육회 · 사시미</h3>
+          <ul class="menu-list">
+            <li class="menu-item"><span class="menu-name">한우육회</span><span class="menu-price">25,000원</span></li>
+            <li class="menu-item"><span class="menu-name">한우육사시미</span><span class="menu-price">25,000원</span></li>
+          </ul>
+        </div>
+        <div class="menu-card">
+          <h3>인기 세트 메뉴</h3>
+          <ul class="menu-list">
+            <li class="menu-item"><span class="menu-name">모듬한판 + 한우육회</span><span class="menu-price">61,000원</span></li>
+            <li class="menu-item"><span class="menu-name">한우곱창(2인) + 한우육회</span><span class="menu-price">71,000원</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-meal">
+        <div class="menu-card">
+          <h3>전골 메뉴</h3>
+          <ul class="menu-list">
+            <li class="menu-item"><span class="menu-name">곱창전골 (2인)</span><span class="menu-price">38,000원</span></li>
+            <li class="menu-item"><span class="menu-name">곱대전골 (2인)</span><span class="menu-price">38,000원</span></li>
+          </ul>
+        </div>
+        <div class="menu-card">
+          <h3>식사 · 후식</h3>
+          <ul class="menu-list">
+            <li class="menu-item"><span class="menu-name">볶음밥 (2인)</span><span class="menu-price">7,000원</span></li>
+            <li class="menu-item"><span class="menu-name">간장계란밥 / 누룽지</span><span class="menu-price">각 7,000원</span></li>
+            <li class="menu-item"><span class="menu-name">꽃게해장라면</span><span class="menu-price">8,000원</span></li>
+            <li class="menu-item"><span class="menu-name">짜파게티 / 불닭볶음면</span><span class="menu-price">5,000원 / 6,000원</span></li>
+            <li class="menu-item"><span class="menu-name">불닭게티</span><span class="menu-price">10,000원</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="menu-panel" id="tab-drink">
+        <div class="menu-card">
+          <h3>주류 · 음료 <span>물은 셀프입니다</span></h3>
+          <ul class="menu-list">
+            <li class="menu-item"><span class="menu-name">소주 · 맥주 · 막걸리</span><span class="menu-price">5,000원</span></li>
+            <li class="menu-item"><span class="menu-name">매화수 · 청하</span><span class="menu-price">6,000원</span></li>
+            <li class="menu-item"><span class="menu-name">음료</span><span class="menu-price">2,000원</span></li>
+          </ul>
+        </div>
+        <div class="menu-card">
+          <h3>리뷰 이벤트 (택 1 서비스)</h3>
+          <ul class="menu-list">
+            <li class="menu-item"><span class="menu-name">누룽지 또는 음료</span><span class="menu-price">서비스</span></li>
+            <li class="menu-item"><span class="menu-name">간천엽 또는 염통 50g 추가</span><span class="menu-price">서비스</span></li>
+            <li class="menu-item"><span class="menu-name">떡사리 5개 또는 감자사리 2개 추가</span><span class="menu-price">서비스</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <h2 class="sec-title">육곱하기 갤러리</h2>
+        <span class="sec-note">사진을 누르면 크게 볼 수 있어요</span>
+      </div>
+      <div class="gallery">
+        <div class="photo-card" data-full="images/bulshow.jpg">
+          <img src="images/bulshow.jpg" alt="육곱하기 한우곱창 불쇼" />
+          <div class="photo-cap">화려한 불쇼 퍼포먼스</div>
+        </div>
+        <div class="photo-card" data-full="images/daechang.jpg">
+          <img src="images/daechang.jpg" alt="노릇하게 구운 한우대창" />
+          <div class="photo-cap">육즙 가득 한우대창</div>
+        </div>
+        <div class="photo-card" data-full="images/gopchang.jpg">
+          <img src="images/gopchang.jpg" alt="고소한 곱이 찬 한우곱창" />
+          <div class="photo-cap">고소한 곱 가득 한우곱창</div>
+        </div>
+        <div class="photo-card" data-full="images/gan.jpg">
+          <img src="images/gan.jpg" alt="신선한 간 천엽 등골" />
+          <div class="photo-cap">신선한 간 · 천엽 · 등골</div>
+        </div>
+        <div class="photo-card" data-full="images/pakimchi.jpg">
+          <img src="images/pakimchi.jpg" alt="매장에서 직접 담근 파김치" />
+          <div class="photo-cap">매장 직접 담금 파김치</div>
+        </div>
+        <div class="photo-card" data-full="images/sign.jpg">
+          <img src="images/sign.jpg" alt="육곱하기 신풍점 매장 간판" />
+          <div class="photo-cap">신풍역 1번 출구 앞 육곱하기</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="sec-head">
+        <h2 class="sec-title">오시는 길 · 공식 채널</h2>
+      </div>
+      <div class="info-grid">
+        <div class="info-card">
+          <div class="info-row">
+            <div class="info-label">주소</div>
+            <div>서울 영등포구 신풍로 56-1 좌측 101호<br><span class="sec-note">지하철 7호선 신풍역 1번 출구 도보 1분</span></div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">영업시간</div>
+            <div>매일 16:00 ~ 03:00<br><span class="sec-note">매주 일요일 정기휴무 · 늦은 밤 방문 가능</span></div>
+          </div>
+          <div class="info-row">
+            <div class="info-label">배달</div>
+            <div>배달의민족 · 쿠팡이츠 주문 가능</div>
+          </div>
+        </div>
+
+        <div class="info-card">
+          <div style="font-size:14px; font-weight:700; color:#fde68a;">육곱하기 소식 모아보기</div>
+          <div class="sns-grid">
+            <a class="sns-link" href="https://m.place.naver.com/restaurant/38737253" target="_blank" rel="noopener">🟢 네이버 플레이스</a>
+            <a class="sns-link" href="https://blog.naver.com/amygdaline3" target="_blank" rel="noopener">📝 네이버 블로그</a>
+            <a class="sns-link" href="https://www.instagram.com/6xhaki/" target="_blank" rel="noopener">📸 인스타그램</a>
+            <a class="sns-link" href="https://www.youtube.com/@%EC%9C%A1%EA%B3%B1%ED%95%98%EA%B8%B0%EC%8B%A0%ED%92%8D" target="_blank" rel="noopener">▶️ 유튜브</a>
+            <a class="sns-link" href="https://www.tiktok.com/@namjunggil" target="_blank" rel="noopener">🎵 틱톡</a>
+            <a class="sns-link" href="https://x.com/6xhaki" target="_blank" rel="noopener">𝕏 X (트위터)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="owner-bar">
+      <span>육곱하기 신풍점 · 서울 영등포구 신풍로 56-1 좌측 101호 · 신풍역 1번 출구 도보 1분</span>
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="닫기">×</button>
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+  <script>
+    const tabs = document.querySelectorAll('.tab-btn');
+    const panels = document.querySelectorAll('.menu-panel');
+
+    tabs.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.tab;
+        tabs.forEach((b) => b.classList.toggle('active', b === btn));
+        panels.forEach((p) => p.classList.toggle('active', p.id === 'tab-' + target));
+      });
+    });
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxClose = document.getElementById('lightbox-close');
+
+    document.querySelectorAll('.photo-card').forEach((card) => {
+      card.addEventListener('click', () => {
+        lightboxImg.src = card.dataset.full;
+        lightbox.classList.add('open');
+      });
+    });
+
+    lightboxClose.addEventListener('click', () => lightbox.classList.remove('open'));
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) lightbox.classList.remove('open');
+    });
+  </script>
+</body>
+</html>
