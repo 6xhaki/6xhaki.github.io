@@ -462,8 +462,23 @@
 
     /* Shorts */
     .shorts-wrap {
-      display: flex;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 340px));
+      gap: 18px;
       justify-content: center;
+    }
+
+    .shorts-new {
+      display: inline-block;
+      margin-right: 5px;
+      padding: 1px 7px 2px;
+      border-radius: 999px;
+      background: var(--accent-hot);
+      color: #fff;
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      vertical-align: 1px;
     }
 
     .shorts-card {
@@ -787,6 +802,13 @@
         <span class="sec-note">매장에서 직접 찍은 영상</span>
       </div>
       <div class="shorts-wrap">
+        <div class="shorts-card">
+          <video controls playsinline preload="metadata" poster="images/shorts_1216_thumb.jpg" style="width:100%; aspect-ratio:9/16; border-radius:14px; background:#000; display:block;">
+            <source src="videos/modeum_1216.mp4" type="video/mp4">
+            브라우저가 영상을 재생하지 못하면 <a href="videos/modeum_1216.mp4">영상 파일</a>을 내려받아 주세요.
+          </video>
+          <div class="shorts-cap"><span class="shorts-new">NEW</span>연말 모임은 곱창 한판! · 한우곱창부터 대창까지</div>
+        </div>
         <div class="shorts-card">
           <video controls playsinline preload="metadata" poster="images/shorts_1215_thumb.jpg" style="width:100%; aspect-ratio:9/16; border-radius:14px; background:#000; display:block;">
             <source src="videos/yeojaset_1215.mp4" type="video/mp4">
